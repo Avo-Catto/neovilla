@@ -4,6 +4,7 @@ if exists("syntax_on")
 endif
 
 let g:colors_name = "vanilla"
+set notermguicolors
 
 highlight SpecialKey term=bold ctermfg=3 guifg=Blue
 highlight! link EndOfBuffer NonText

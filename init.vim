@@ -2,11 +2,11 @@
 set tabstop=4		" tabs width in columns
 set shiftwidth=4	" shift width in columns
 set expandtab		" convert tab to whitespaces
-set number			" enable line numbers
-syntax on			" enable syntax highlighting
-set notermguicolors
-colorscheme vanilla
-set laststatus=0
+set laststatus=0    " disable status bar
+set number          " enable line numbers
+set signcolumn=yes  " permanently enable lsp signcol
+syntax on           " enable syntax highlighting
+colorscheme vanilla " apply colorscheme
 
 
 " Keybinds
