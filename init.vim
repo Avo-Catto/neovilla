@@ -8,11 +8,40 @@ set notermguicolors
 colorscheme vanilla
 set laststatus=0
 
+
+" Keybinds
+let mapleader = " "
+
+" Navigation
+nnoremap <C-h> <C-w>h
+nnoremap <C-j> <C-w>j
+nnoremap <C-k> <C-w>k
+nnoremap <C-l> <C-w>l
+
+" Terminal
+nnoremap <leader>th :split  \| terminal<CR>i
+nnoremap <leader>tv :vsplit \| terminal<CR>i 
+tnoremap <C-x> <C-\><C-n>
+tnoremap <Esc> <C-\><C-n>
+
+" Lsp Autocompletion
+inoremap <C-l> <C-x><C-o>
+
+" Tabs
+nnoremap <leader>tn :tabnew<CR>
+nnoremap <leader>tc :tabclose<CR>
+nnoremap <Tab>      :tabnext<CR>
+nnoremap <S-Tab>    :tabprevious<CR>
+
+" Buffers
+nnoremap <leader>ba :badd<Space>
+nnoremap <leader>bd :bdelete<CR>
+nnoremap gb :bnext<CR>
+nnoremap gB :bprevious<CR>
+
+
 " Plugins
 call plug#begin()
-
-" Nvim-cmp
-Plug 'hrsh7th/nvim-cmp'
 
 " Nvim-lspconfig
 Plug 'neovim/nvim-lspconfig'
@@ -24,12 +53,3 @@ Plug 'nvim-treesitter/nvim-treesitter'
 Plug 'folke/which-key.nvim'
 
 call plug#end()
-
-" Keybinds
-
-let mapleader = " "
-
-" Terminal
-nnoremap <leader>th :split \| terminal<CR>i
-nnoremap <leader>tv :vsplit \| terminal<CR>i 
-tnoremap <C-x> <C-\><C-n>
