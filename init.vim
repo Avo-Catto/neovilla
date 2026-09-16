@@ -24,9 +24,6 @@ nnoremap <leader>tv :vsplit \| terminal<CR>i
 tnoremap <C-x> <C-\><C-n>
 tnoremap <Esc> <C-\><C-n>
 
-" Lsp Autocompletion
-inoremap <C-l> <C-x><C-o>
-
 " Tabs
 nnoremap <leader>tn :tabnew<CR>
 nnoremap <leader>tc :tabclose<CR>
@@ -39,6 +36,12 @@ nnoremap <leader>bd :bdelete<CR>
 nnoremap gb :bnext<CR>
 nnoremap gB :bprevious<CR>
 
+" Lsp Autocompletion
+inoremap <C-l> <C-x><C-o>
+inoremap <expr> <C-l> pumvisible() ? "\<C-n>" : "\<C-x>\<C-o>"
+
+" Jump to definition
+nnoremap gd :lua vim.lsp.buf.definition()<CR>
 
 " Plugins
 call plug#begin()
