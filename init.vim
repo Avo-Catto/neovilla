@@ -43,6 +43,12 @@ inoremap <expr> <C-l> pumvisible() ? "\<C-n>" : "\<C-x>\<C-o>"
 " Jump to definition
 nnoremap gd :lua vim.lsp.buf.definition()<CR>
 
+" File tree
+nnoremap <leader>nc :Neotree current toggle float<CR>
+nnoremap <leader>nr :Neotree reveal toggle float<CR>
+nnoremap <leader>ng :Neotree git_status toggle flaot<CR>
+nnoremap <leader>nb :Neotree buffers toggle flaot<CR>
+
 " Plugins
 call plug#begin()
 
@@ -54,5 +60,11 @@ Plug 'nvim-treesitter/nvim-treesitter'
 
 " Which-key
 Plug 'folke/which-key.nvim'
+
+" File Tree
+Plug 'nvim-neo-tree/neo-tree.nvim'
+Plug 'MunifTanjim/nui.nvim'
+Plug 'nvim-lua/plenary.nvim'
+Plug 'nvim-tree/nvim-web-devicons'
 
 call plug#end()
