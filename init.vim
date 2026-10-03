@@ -46,8 +46,8 @@ nnoremap gd :lua vim.lsp.buf.definition()<CR>
 " File tree
 nnoremap <leader>nc :Neotree current toggle float<CR>
 nnoremap <leader>nr :Neotree reveal toggle float<CR>
-nnoremap <leader>ng :Neotree git_status toggle flaot<CR>
-nnoremap <leader>nb :Neotree buffers toggle flaot<CR>
+nnoremap <leader>ng :Neotree git_status toggle float<CR>
+nnoremap <leader>nb :Neotree buffers toggle float<CR>
 
 " Plugins
 call plug#begin()
