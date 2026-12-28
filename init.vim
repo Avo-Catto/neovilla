@@ -5,6 +5,9 @@ set expandtab		" convert tab to whitespaces
 set laststatus=0    " disable status bar
 set number          " enable line numbers
 set signcolumn=yes  " permanently enable lsp signcol
+set splitright      " split on right side
+set splitbelow      " split on lower half
+set scrolloff=5     " keeps lines above & below visible
 syntax on           " enable syntax highlighting
 colorscheme vanilla " apply colorscheme
 
