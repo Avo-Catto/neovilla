@@ -22,8 +22,8 @@ nnoremap <C-k> <C-w>k
 nnoremap <C-l> <C-w>l
 
 " Terminal
-nnoremap <leader>th :split  \| terminal<CR>i
-nnoremap <leader>tv :vsplit \| terminal<CR>i 
+nnoremap <leader>th :split  \| terminal<CR>
+nnoremap <leader>tv :vsplit \| terminal<CR>
 tnoremap <C-x> <C-\><C-n>
 tnoremap <Esc> <C-\><C-n>
 
@@ -40,7 +40,6 @@ nnoremap gb :bnext<CR>
 nnoremap gB :bprevious<CR>
 
 " Lsp Autocompletion
-inoremap <C-l> <C-x><C-o>
 inoremap <expr> <C-l> pumvisible() ? "\<C-n>" : "\<C-x>\<C-o>"
 
 " Jump to definition
