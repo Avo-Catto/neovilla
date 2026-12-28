@@ -37,4 +37,4 @@ Now you are ready to go.
 | Space + ng     | Open NeoTree git status view.                        |
 | Space + nb     | Open NeoTree buffer explorer.                        |
 ## Contribution
-Contributions are always welcome. Hence if you got a plugin or a keybind that you consider essential or very convenient, please consider contributing as long as it aligns with the goal described above.
+Contributions are always welcome. So if you got a plugin or a keybind that you consider essential or very convenient, please consider contributing as long as it aligns with the goal described above.
